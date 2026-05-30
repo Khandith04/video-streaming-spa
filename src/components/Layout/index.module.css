@@ -1,0 +1,22 @@
+.layout {
+  min-height: 100vh;
+}
+
+.light {
+  background: #ffffff;
+  color: black;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.content {
+  display: flex;
+}
+
+.main {
+  flex: 1;
+  padding: 24px;
+}

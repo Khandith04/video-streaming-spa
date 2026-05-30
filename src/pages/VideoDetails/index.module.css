@@ -1,0 +1,97 @@
+.videoDetailsContainer {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.playerWrapper {
+  width: 100%;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.channelName {
+  font-size: 18px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+.views {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.duration {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.actionButton {
+  border: none;
+  background-color: #e2e8f0;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.actionButton:hover {
+  transform: translateY(-2px);
+}
+
+.activeLike {
+  background-color: #2563eb;
+  color: white;
+}
+
+.activeDislike {
+  background-color: #dc2626;
+  color: white;
+}
+
+.activeSave {
+  background-color: #16a34a;
+  color: white;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #334155;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 22px;
+  }
+
+  .channelName {
+    font-size: 16px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .actionButton {
+    width: 100%;
+  }
+}
